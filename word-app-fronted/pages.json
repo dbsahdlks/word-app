@@ -1,0 +1,141 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register/register",
+      "style": {
+        "navigationBarTitleText": "注册",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/learn/learn",
+      "style": {
+        "navigationBarTitleText": "单词学习"
+      }
+    },
+    {
+      "path": "pages/social/social",
+      "style": {
+        "navigationBarTitleText": "一起背"
+      }
+    },
+    {
+      "path": "pages/progress/progress",
+      "style": {
+        "navigationBarTitleText": "学习记录"
+      }
+    },
+    {
+      "path": "pages/settings/settings",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/review/review",
+      "style": {
+        "navigationBarTitleText": "复习模式"
+      }
+    },
+    {
+      "path": "pages/spelling/spelling",
+      "style": {
+        "navigationBarTitleText": "拼写测试"
+      }
+    },
+    {
+      "path": "pages/plan-edit/plan-edit",
+        "style": {
+          "navigationBarTitleText": "修改计划",
+          "navigationBarBackgroundColor": "#FFFFFF",
+          "navigationBarTextStyle": "black"
+        }
+    },
+    {
+      "path": "pages/learn-mode/learn-mode",
+      "style": {
+        "navigationBarTitleText": "学习模式",
+        "navigationBarBackgroundColor": "#007AFF",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+    	"path" : "pages/manage/manage",
+    	"style" : 
+    	{
+    		"navigationBarTitleText" : ""
+    	}
+    },
+    {
+    	"path" : "pages/study-page/study-page",
+    	"style": {
+    	        "navigationBarTitleText": "学习",
+    	        "navigationBarBackgroundColor": "#667eea",
+    	        "navigationBarTextStyle": "white"
+    	      }
+	},
+	{
+		"path": "pages/spelling-page/spelling-page",
+		"style": {
+			"navigationBarTitleText": ""
+		}
+	},
+	{
+		"path": "pages/ai-chat/ai-chat",
+		"style": {
+			"navigationBarTitleText": ""
+		}
+	},
+	{
+		"path": "pages/room-detail-page/room-detail-page",
+		"style": {
+			"navigationBarTitleText": ""
+		}
+	}
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "单词记忆大师",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#007AFF",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/learn/learn",
+        "iconPath": "static/tabbar/learn.png",
+        "selectedIconPath": "static/tabbar/learn-active.png",
+        "text": "学习"
+      },
+      {
+        "pagePath": "pages/social/social",
+        "iconPath": "static/tabbar/social.png",
+        "selectedIconPath": "static/tabbar/social-active.png",
+        "text": "一起背"
+      },
+      {
+        "pagePath": "pages/progress/progress",
+        "iconPath": "static/tabbar/progress.png",
+        "selectedIconPath": "static/tabbar/progress-active.png",
+        "text": "我的"
+      }
+    ]
+  }
+}

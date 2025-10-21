@@ -1,0 +1,16 @@
+{
+  "name": "word-learn",
+  "version": "1.0.0",
+  "description": "单词学习应用",
+  "main": "main.js",
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0",
+    "@dcloudio/uni-mp-vue": "^3.0.0",
+    "@dcloudio/uni-ui": "^1.5.11",
+    "vue": "^3.0.0",
+    "vuex": "^4.0.0"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "^3.0.0"
+  }
+}

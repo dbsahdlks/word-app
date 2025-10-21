@@ -1,0 +1,8 @@
+{
+  "name": "deepseek-chat",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {},
+    "uni-cloud-ai": {}
+  }
+}

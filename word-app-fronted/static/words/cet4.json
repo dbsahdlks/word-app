@@ -1,0 +1,146 @@
+[
+  {
+    "word": "abandon",
+    "phonetic": "əˈbændən",
+    "meaning": [
+      { "part": "v.", "def": "放弃；抛弃；遗弃" },
+      { "part": "n.", "def": "放任；放纵" }
+    ]
+  },
+  {
+    "word": "ability",
+    "phonetic": "əˈbɪləti",
+    "meaning": [
+      { "part": "n.", "def": "能力；才能；才智" }
+    ]
+  },
+  {
+    "word": "abnormal",
+    "phonetic": "æbˈnɔːml",
+    "meaning": [
+      { "part": "adj.", "def": "反常的；异常的；变态的" }
+    ]
+  },
+  {
+    "word": "abundant",
+    "phonetic": "əˈbʌndənt",
+    "meaning": [
+      { "part": "adj.", "def": "丰富的；充裕的；大量的" }
+    ]
+  },
+  {
+    "word": "accelerate",
+    "phonetic": "əkˈseləreɪt",
+    "meaning": [
+      { "part": "v.", "def": "加速；促进；增加" }
+    ]
+  },
+  {
+    "word": "access",
+    "phonetic": "ˈækses",
+    "meaning": [
+      { "part": "n.", "def": "通道；进入；使用权" },
+      { "part": "v.", "def": "接近；使用；获取" }
+    ]
+  },
+  {
+    "word": "accommodate",
+    "phonetic": "əˈkɒmədeɪt",
+    "meaning": [
+      { "part": "v.", "def": "容纳；适应；为…提供住宿" }
+    ]
+  },
+  {
+    "word": "accompany",
+    "phonetic": "əˈkʌmpəni",
+    "meaning": [
+      { "part": "v.", "def": "陪伴；伴随；为…伴奏" }
+    ]
+  },
+  {
+    "word": "accomplish",
+    "phonetic": "əˈkʌmplɪʃ",
+    "meaning": [
+      { "part": "v.", "def": "完成；实现；达到" }
+    ]
+  },
+  {
+    "word": "accumulate",
+    "phonetic": "əˈkjuːmjəleɪt",
+    "meaning": [
+      { "part": "v.", "def": "积累；积聚；堆积" }
+    ]
+  },
+  {
+    "word": "accurate",
+    "phonetic": "ˈækjərət",
+    "meaning": [
+      { "part": "adj.", "def": "准确的；精确的；正确无误的" }
+    ]
+  },
+  {
+    "word": "achieve",
+    "phonetic": "əˈtʃiːv",
+    "meaning": [
+      { "part": "v.", "def": "达到；实现；完成" }
+    ]
+  },
+  {
+    "word": "acquire",
+    "phonetic": "əˈkwaɪə",
+    "meaning": [
+      { "part": "v.", "def": "获得；取得；学到" }
+    ]
+  },
+  {
+    "word": "adapt",
+    "phonetic": "əˈdæpt",
+    "meaning": [
+      { "part": "v.", "def": "适应；改编；修改" }
+    ]
+  },
+  {
+    "word": "adequate",
+    "phonetic": "ˈædɪkwət",
+    "meaning": [
+      { "part": "adj.", "def": "足够的；适当的；能胜任的" }
+    ]
+  },
+  {
+    "word": "adjust",
+    "phonetic": "əˈdʒʌst",
+    "meaning": [
+      { "part": "v.", "def": "调整；校准；适应" }
+    ]
+  },
+  {
+    "word": "adopt",
+    "phonetic": "əˈdɒpt",
+    "meaning": [
+      { "part": "v.", "def": "采用；收养；接受" }
+    ]
+  },
+  {
+    "word": "advance",
+    "phonetic": "ədˈvɑːns",
+    "meaning": [
+      { "part": "v.", "def": "前进；发展；推进" },
+      { "part": "n.", "def": "前进；进展；预付款" }
+    ]
+  },
+  {
+    "word": "advantage",
+    "phonetic": "ədˈvɑːntɪdʒ",
+    "meaning": [
+      { "part": "n.", "def": "优势；有利条件；好处" }
+    ]
+  },
+  {
+    "word": "advocate",
+    "phonetic": "ˈædvəkeɪt",
+    "meaning": [
+      { "part": "v.", "def": "提倡；主张；拥护" },
+      { "part": "n.", "def": "倡导者；支持者；律师" }
+    ]
+  }
+]

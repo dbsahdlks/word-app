@@ -1,0 +1,9 @@
+// 路径: uniCloud/cloudfunctions/common/uni-config-center/ai-chat/config.json
+{
+  "provider": "deepseek", // AI服务提供商，例如 deepseek, openai, baidu, minimax, azure:cite[10]
+  "apiKey": "sk-ef1427330c5d43b69e1260078fe74f60", // 你的API密钥:cite[5]:cite[10]
+  "proxy": "https://api.deepseek.com", // 代理地址（如需要）:cite[5]:cite[10]
+  "model": "deepseek-chat", // 使用的模型:cite[5]
+  "max_tokens": 1000, // 生成内容的最大token数:cite[5]
+  "temperature": 0.7 // 控制回复的随机性:cite[10]
+}

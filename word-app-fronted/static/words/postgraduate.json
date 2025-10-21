@@ -1,0 +1,147 @@
+[
+  {
+    "word": "abandon",
+    "phonetic": "əˈbændən",
+    "meaning": [
+      { "part": "v.", "def": "放弃；抛弃；遗弃" },
+      { "part": "n.", "def": "放任；放纵" }
+    ]
+  },
+  {
+    "word": "ability",
+    "phonetic": "əˈbɪləti",
+    "meaning": [
+      { "part": "n.", "def": "能力；才能；才智" }
+    ]
+  },
+  {
+    "word": "abnormal",
+    "phonetic": "æbˈnɔːml",
+    "meaning": [
+      { "part": "adj.", "def": "反常的；异常的；变态的" }
+    ]
+  },
+  {
+    "word": "abort",
+    "phonetic": "əˈbɔːt",
+    "meaning": [
+      { "part": "v.", "def": "中止；流产；夭折" }
+    ]
+  },
+  {
+    "word": "abound",
+    "phonetic": "əˈbaʊnd",
+    "meaning": [
+      { "part": "v.", "def": "大量存在；充满；富于" }
+    ]
+  },
+  {
+    "word": "abroad",
+    "phonetic": "əˈbrɔːd",
+    "meaning": [
+      { "part": "adv.", "def": "在国外；到国外；广为流传" }
+    ]
+  },
+  {
+    "word": "abrupt",
+    "phonetic": "əˈbrʌpt",
+    "meaning": [
+      { "part": "adj.", "def": "突然的；意外的；粗鲁的" }
+    ]
+  },
+  {
+    "word": "absence",
+    "phonetic": "ˈæbsəns",
+    "meaning": [
+      { "part": "n.", "def": "缺席；不在；缺乏" }
+    ]
+  },
+  {
+    "word": "absolute",
+    "phonetic": "ˈæbsəluːt",
+    "meaning": [
+      { "part": "adj.", "def": "绝对的；完全的；专制的" }
+    ]
+  },
+  {
+    "word": "absorb",
+    "phonetic": "əbˈsɔːb",
+    "meaning": [
+      { "part": "v.", "def": "吸收；理解；使全神贯注" }
+    ]
+  },
+  {
+    "word": "abstract",
+    "phonetic": "ˈæbstrækt",
+    "meaning": [
+      { "part": "adj.", "def": "抽象的；理论的；抽象派的" },
+      { "part": "n.", "def": "摘要；抽象派艺术作品" }
+    ]
+  },
+  {
+    "word": "abundant",
+    "phonetic": "əˈbʌndənt",
+    "meaning": [
+      { "part": "adj.", "def": "丰富的；充裕的；大量的" }
+    ]
+  },
+  {
+    "word": "abuse",
+    "phonetic": "əˈbjuːs",
+    "meaning": [
+      { "part": "v.", "def": "滥用；虐待；辱骂" },
+      { "part": "n.", "def": "滥用；虐待；辱骂" }
+    ]
+  },
+  {
+    "word": "academic",
+    "phonetic": "ˌækəˈdemɪk",
+    "meaning": [
+      { "part": "adj.", "def": "学术的；理论的；学院的" },
+      { "part": "n.", "def": "学者；大学生；学究" }
+    ]
+  },
+  {
+    "word": "accelerate",
+    "phonetic": "əkˈseləreɪt",
+    "meaning": [
+      { "part": "v.", "def": "加速；促进；增加" }
+    ]
+  },
+  {
+    "word": "access",
+    "phonetic": "ˈækses",
+    "meaning": [
+      { "part": "n.", "def": "通道；进入；使用权" },
+      { "part": "v.", "def": "接近；使用；获取" }
+    ]
+  },
+  {
+    "word": "accessible",
+    "phonetic": "əkˈsesəbl",
+    "meaning": [
+      { "part": "adj.", "def": "可接近的；可理解的；易得到的" }
+    ]
+  },
+  {
+    "word": "accommodate",
+    "phonetic": "əˈkɒmədeɪt",
+    "meaning": [
+      { "part": "v.", "def": "容纳；适应；为…提供住宿" }
+    ]
+  },
+  {
+    "word": "accompany",
+    "phonetic": "əˈkʌmpəni",
+    "meaning": [
+      { "part": "v.", "def": "陪伴；伴随；为…伴奏" }
+    ]
+  },
+  {
+    "word": "accomplish",
+    "phonetic": "əˈkʌmplɪʃ",
+    "meaning": [
+      { "part": "v.", "def": "完成；实现；达到" }
+    ]
+  }
+]

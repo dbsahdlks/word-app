@@ -1,0 +1,144 @@
+[
+  {
+    "word": "abandonment",
+    "phonetic": "əˈbændənmənt",
+    "meaning": [
+      { "part": "n.", "def": "放弃；遗弃；抛弃" }
+    ]
+  },
+  {
+    "word": "abbreviate",
+    "phonetic": "əˈbriːvieɪt",
+    "meaning": [
+      { "part": "v.", "def": "缩写；简化；缩短" }
+    ]
+  },
+  {
+    "word": "abdomen",
+    "phonetic": "ˈæbdəmən",
+    "meaning": [
+      { "part": "n.", "def": "腹部；下腹" }
+    ]
+  },
+  {
+    "word": "abduct",
+    "phonetic": "æbˈdʌkt",
+    "meaning": [
+      { "part": "v.", "def": "绑架；诱拐；劫持" }
+    ]
+  },
+  {
+    "word": "abide",
+    "phonetic": "əˈbaɪd",
+    "meaning": [
+      { "part": "v.", "def": "遵守；忍受；停留" }
+    ]
+  },
+  {
+    "word": "abnormalities",
+    "phonetic": "ˌæbnɔːˈmæləti",
+    "meaning": [
+      { "part": "n.", "def": "异常；反常；畸形" }
+    ]
+  },
+  {
+    "word": "abort",
+    "phonetic": "əˈbɔːt",
+    "meaning": [
+      { "part": "v.", "def": "中止；流产；夭折" }
+    ]
+  },
+  {
+    "word": "abound",
+    "phonetic": "əˈbaʊnd",
+    "meaning": [
+      { "part": "v.", "def": "大量存在；充满；富于" }
+    ]
+  },
+  {
+    "word": "abrasion",
+    "phonetic": "əˈbreɪʒn",
+    "meaning": [
+      { "part": "n.", "def": "磨损；擦伤；磨耗" }
+    ]
+  },
+  {
+    "word": "abrogate",
+    "phonetic": "ˈæbrəɡeɪt",
+    "meaning": [
+      { "part": "v.", "def": "废除；取消；撤销" }
+    ]
+  },
+  {
+    "word": "abrupt",
+    "phonetic": "əˈbrʌpt",
+    "meaning": [
+      { "part": "adj.", "def": "突然的；意外的；粗鲁的" }
+    ]
+  },
+  {
+    "word": "abscond",
+    "phonetic": "əbˈskɒnd",
+    "meaning": [
+      { "part": "v.", "def": "潜逃；逃亡；失踪" }
+    ]
+  },
+  {
+    "word": "absence",
+    "phonetic": "ˈæbsəns",
+    "meaning": [
+      { "part": "n.", "def": "缺席；不在；缺乏" }
+    ]
+  },
+  {
+    "word": "absolute",
+    "phonetic": "ˈæbsəluːt",
+    "meaning": [
+      { "part": "adj.", "def": "绝对的；完全的；专制的" }
+    ]
+  },
+  {
+    "word": "absorb",
+    "phonetic": "əbˈsɔːb",
+    "meaning": [
+      { "part": "v.", "def": "吸收；理解；使全神贯注" }
+    ]
+  },
+  {
+    "word": "abstract",
+    "phonetic": "ˈæbstrækt",
+    "meaning": [
+      { "part": "adj.", "def": "抽象的；理论的；抽象派的" },
+      { "part": "n.", "def": "摘要；抽象派艺术作品" }
+    ]
+  },
+  {
+    "word": "abundant",
+    "phonetic": "əˈbʌndənt",
+    "meaning": [
+      { "part": "adj.", "def": "丰富的；充裕的；大量的" }
+    ]
+  },
+  {
+    "word": "abuse",
+    "phonetic": "əˈbjuːs",
+    "meaning": [
+      { "part": "v.", "def": "滥用；虐待；辱骂" },
+      { "part": "n.", "def": "滥用；虐待；辱骂" }
+    ]
+  },
+  {
+    "word": "abusive",
+    "phonetic": "əˈbjuːsɪv",
+    "meaning": [
+      { "part": "adj.", "def": "辱骂的；虐待的；滥用的" }
+    ]
+  },
+  {
+    "word": "abut",
+    "phonetic": "əˈbʌt",
+    "meaning": [
+      { "part": "v.", "def": "邻接；毗连；紧靠" }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "batchImportWords", 
+  "version": "1.0.0",
+  "description": "批量导入单词云函数",
+  "main": "index.js",
+  "dependencies": {}
+}

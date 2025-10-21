@@ -1,0 +1,8 @@
+// cloudfunctions/wordService/package.json
+{
+  "name": "wordService",
+  "version": "1.0.0",
+  "description": "单词数据服务",
+  "main": "index.js",
+  "dependencies": {}
+}

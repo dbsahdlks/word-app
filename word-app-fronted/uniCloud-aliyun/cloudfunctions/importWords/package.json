@@ -1,0 +1,8 @@
+
+{
+  "name": "importWords",
+  "version": "1.0.0",
+  "description": "导入单词数据",
+  "main": "index.js",
+  "dependencies": {}
+}
